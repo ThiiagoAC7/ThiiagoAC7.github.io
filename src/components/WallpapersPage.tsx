@@ -13,7 +13,7 @@ import type { Lang } from "@/lib/preferences";
 const COPY = {
   en: {
     title: "Wallpapers",
-    lead: "Desktop wallpapers from my Linux setup, grouped by palette and theme. Thumbnails load locally; selecting an image previews and downloads the full-resolution source.",
+    lead: "Desktop wallpapers from my Linux setup",
     repoLabel: "ThiiagoAC7/wallpapers ↗",
     all: "all",
     filterPlaceholder: "filter by name...",
@@ -35,7 +35,7 @@ const COPY = {
   },
   pt: {
     title: "Wallpapers",
-    lead: "Papéis de parede do meu ambiente Linux, organizados por paleta e tema. As miniaturas carregam localmente; ao selecionar uma imagem, a versão original em alta resolução é exibida e fica disponível para download.",
+    lead: "Papéis de parede do meu ambiente Linux",
     repoLabel: "ThiiagoAC7/wallpapers ↗",
     all: "todos",
     filterPlaceholder: "filtrar por nome...",
@@ -167,9 +167,9 @@ export function WallpapersPage({ lang, baseUrl }: { lang: Lang; baseUrl: string 
 
   return (
     <section className="sec wp-page">
-      <div className="sec-head wp-head">
+      <div className="sec-head page-head">
         <h2>{copy.title}</h2>
-        <span className="wp-head-meta">
+        <span className="page-head-meta">
           {WALLPAPERS.length} ·{" "}
           <a href={WALLPAPERS_REPO} target="_blank" rel="noreferrer">
             {copy.repoLabel}
@@ -177,7 +177,7 @@ export function WallpapersPage({ lang, baseUrl }: { lang: Lang; baseUrl: string 
         </span>
       </div>
 
-      <p className="wp-lead">{copy.lead}</p>
+      <p className="page-lead">{copy.lead}</p>
 
       <div className="wp-toolbar">
         <div className="wp-cats" role="tablist" aria-label={copy.title}>

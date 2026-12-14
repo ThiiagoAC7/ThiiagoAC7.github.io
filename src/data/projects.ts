@@ -109,21 +109,6 @@ export const PROJECTS: ProjectEntry[] = [
     github: "https://github.com/ThiiagoAC7/crawling_youtube",
   },
   {
-    id: "linux-dotfiles",
-    title: {
-      en: "Linux Configuration Files (.dotfiles)",
-      pt: "Arquivos de Configuração Linux (.dotfiles)",
-    },
-    year: { en: "Ongoing", pt: "Contínuo" },
-    featured: true,
-    highlights: {
-      en: ["Personal Linux desktop configuration files across i3-wm, polybar, zsh, wezterm, and rofi."],
-      pt: ["Arquivos pessoais de configuração do ambiente desktop Linux (i3-wm, polybar, zsh, wezterm, rofi)."],
-    },
-    technologies: ["Linux", "i3-wm", "polybar", "zsh", "wezterm", "rofi"],
-    github: "https://github.com/thiiagoac7/.config",
-  },
-  {
     id: "ml-ops-ingestion",
     title: {
       en: "ML Application: Data Ingestion, Quality Control, and Prediction",
@@ -230,37 +215,5 @@ export const PROJECTS: ProjectEntry[] = [
     },
     technologies: ["Python", "JFlap", "LaTeX"],
     github: "https://github.com/ThiiagoAC7/ftc-minimizing-afd",
-  },
-  {
-    id: "neovim-config",
-    title: {
-      en: "NeoVim Config",
-      pt: "Configuração NeoVim",
-    },
-    year: { en: "Ongoing", pt: "Contínuo" },
-    highlights: {
-      en: ["Personal modular Neovim configuration."],
-      pt: ["Configuração pessoal modular do Neovim."],
-    },
-    technologies: ["Neovim", "Lua"],
-    github: "https://github.com/thiiagoac7/nvim",
-  },
-  {
-    id: "wezterm-session-manager",
-    title: {
-      en: "Wezterm Session Manager",
-      pt: "Wezterm Session Manager",
-    },
-    year: { en: "Ongoing", pt: "Contínuo" },
-    highlights: {
-      en: [
-        "Fork of the original wezterm-session-manager with improvements to workspace saving, loading from saved workspaces, workspace deletion, and other workflow enhancements.",
-      ],
-      pt: [
-        "Fork do wezterm-session-manager original com melhorias para salvamento, carregamento e exclusão de workspaces, além de outros aprimoramentos de fluxo de trabalho.",
-      ],
-    },
-    technologies: ["Lua", "Wezterm"],
-    github: "https://github.com/ThiiagoAC7/wezterm-session-manager",
   },
 ];

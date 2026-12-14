@@ -38,7 +38,10 @@ export function SidebarRail({
   onToggleTheme,
 }: SidebarRailProps) {
   const cvUrl = routeHref("cv", baseUrl);
-  const wallpapersUrl = routeHref("wallpapers", baseUrl);
+  const pageLinks = [
+    { route: "projects" as const, label: copy.projectsLabel },
+    { route: "wallpapers" as const, label: copy.wallpapersLabel },
+  ];
 
   function handleRouteClick(target: PageRoute) {
     return (e: React.MouseEvent<HTMLAnchorElement>) => {
@@ -70,38 +73,33 @@ export function SidebarRail({
 
       <nav aria-label={copy.navAriaLabel} className="no-print rail-nav">
         {route === "cv" ? (
-          <>
-            {copy.sections.map((section) => (
-              <a
-                key={section.id}
-                href={`#${section.id}`}
-                className={clsx(activeSection === section.id && "is-active")}
-              >
-                <span>{section.num}.</span> {section.label}
-              </a>
-            ))}
+          copy.sections.map((section) => (
             <a
-              href={wallpapersUrl}
-              onClick={handleRouteClick("wallpapers")}
-              className="rail-page-link"
+              key={section.id}
+              href={`#${section.id}`}
+              className={clsx(activeSection === section.id && "is-active")}
             >
-              <span>→</span> {copy.wallpapersLabel}
+              <span>{section.num}.</span> {section.label}
             </a>
-          </>
+          ))
         ) : (
-          <>
-            <a href={cvUrl} onClick={handleRouteClick("cv")}>
-              {copy.backToCvLabel}
-            </a>
-            <a
-              href={wallpapersUrl}
-              onClick={handleRouteClick("wallpapers")}
-              className="is-active"
-            >
-              <span>•</span> {copy.wallpapersLabel}
-            </a>
-          </>
+          <a href={cvUrl} onClick={handleRouteClick("cv")}>
+            {copy.backToCvLabel}
+          </a>
         )}
+        {pageLinks.map((page, idx) => (
+          <a
+            key={page.route}
+            href={routeHref(page.route, baseUrl)}
+            onClick={handleRouteClick(page.route)}
+            className={clsx(
+              route === "cv" && idx === 0 && "rail-page-link",
+              route === page.route && "is-active"
+            )}
+          >
+            <span>{route === page.route ? "•" : "→"}</span> {page.label}
+          </a>
+        ))}
       </nav>
 
       <div className="rail-links">

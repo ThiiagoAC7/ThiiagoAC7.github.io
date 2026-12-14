@@ -9,6 +9,7 @@ import {
   SkillsSection,
 } from "@/components/CvSections";
 import { ProjectList } from "@/components/ProjectList";
+import { ProjectsPage } from "@/components/ProjectsPage";
 import { SidebarRail } from "@/components/SidebarRail";
 import { WallpapersPage } from "@/components/WallpapersPage";
 import { CV_DATA } from "@/data/cv";
@@ -92,6 +93,8 @@ export function App() {
       <main className={clsx("main-col", route === "wallpapers" && "is-wide")}>
         {route === "wallpapers" ? (
           <WallpapersPage lang={lang} baseUrl={baseUrl} />
+        ) : route === "projects" ? (
+          <ProjectsPage lang={lang} />
         ) : (
           <>
             <AboutSection copy={copy} thesisTitle={thesisTitle} />

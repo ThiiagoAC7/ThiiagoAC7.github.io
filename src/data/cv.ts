@@ -36,6 +36,7 @@ export type CvCopy = {
   themeAriaLight: string;
   themeAriaDark: string;
   emailLabel: string;
+  projectsLabel: string;
   wallpapersLabel: string;
   backToCvLabel: string;
   sections: SectionNavItem[];
@@ -69,6 +70,7 @@ export const CV_DATA: Record<Lang, CvCopy> = {
     themeAriaLight: "Switch to light mode",
     themeAriaDark: "Switch to dark mode",
     emailLabel: "email ↗",
+    projectsLabel: "Projects",
     wallpapersLabel: "Wallpapers",
     backToCvLabel: "← Curriculum Vitae",
     sections: [
@@ -82,7 +84,7 @@ export const CV_DATA: Record<Lang, CvCopy> = {
       about: "About & Research",
       experience: "Experience",
       education: "Education",
-      projects: "Selected Projects",
+      projects: "Projects",
       skills: "Toolkit & Environment",
     },
     bio: "Computer Science Master's student at Pontifícia Universidade Católica de Minas Gerais (PUC Minas), researching user behavior on social networks through the lens of Natural Language Processing, Graph Theory, and Machine Learning. Previously completed an academic exchange in Data Science Analytics at EPITA in Paris and worked in data engineering and backend systems.",
@@ -170,6 +172,7 @@ export const CV_DATA: Record<Lang, CvCopy> = {
     themeAriaLight: "Mudar para modo claro",
     themeAriaDark: "Mudar para modo escuro",
     emailLabel: "e-mail ↗",
+    projectsLabel: "Projetos",
     wallpapersLabel: "Wallpapers",
     backToCvLabel: "← Currículo",
     sections: [
@@ -183,7 +186,7 @@ export const CV_DATA: Record<Lang, CvCopy> = {
       about: "Sobre & Pesquisa",
       experience: "Experiência",
       education: "Educação",
-      projects: "Projetos Selecionados",
+      projects: "Projetos",
       skills: "Ferramentas & Ambiente",
     },
     bio: "Mestrando em Ciência da Computação na Pontifícia Universidade Católica de Minas Gerais (PUC Minas), pesquisando comportamento de usuários em redes sociais por meio de Processamento de Linguagem Natural, Teoria dos Grafos e Machine Learning. Realizou intercâmbio acadêmico em Data Science Analytics na EPITA em Paris e atuou com engenharia de dados e sistemas backend.",

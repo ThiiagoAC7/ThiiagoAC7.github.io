@@ -1,17 +1,19 @@
 export type Lang = "en" | "pt";
 export type ThemeMode = "light" | "dark";
-export type PageRoute = "cv" | "wallpapers";
+export type PageRoute = "cv" | "projects" | "wallpapers";
 
 const LANG_KEY = "tac-lang";
 const THEME_KEY = "tac-theme";
 
 export function readRoute(pathname = typeof window !== "undefined" ? window.location.pathname : "/") {
   const clean = pathname.replace(/\/index\.html$/, "").replace(/\/+$/, "");
-  return clean.endsWith("/wallpapers") ? "wallpapers" : "cv";
+  if (clean.endsWith("/projects")) return "projects";
+  if (clean.endsWith("/wallpapers")) return "wallpapers";
+  return "cv";
 }
 
 export function routeHref(route: PageRoute, baseUrl = "/") {
-  return route === "wallpapers" ? `${baseUrl}wallpapers/` : baseUrl;
+  return route === "cv" ? baseUrl : `${baseUrl}${route}/`;
 }
 
 function readStorage(key: string) {
@@ -40,6 +42,8 @@ export function applyLang(lang: Lang, route: PageRoute = "cv") {
   document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
   if (route === "wallpapers") {
     document.title = "Thiago Amado Costa — Wallpapers";
+  } else if (route === "projects") {
+    document.title = lang === "pt" ? "Thiago Amado Costa — Projetos" : "Thiago Amado Costa — Projects";
   } else {
     document.title =
       lang === "pt"

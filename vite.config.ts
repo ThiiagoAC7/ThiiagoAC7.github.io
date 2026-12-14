@@ -9,6 +9,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, "index.html"),
+        projects: path.resolve(__dirname, "projects/index.html"),
         wallpapers: path.resolve(__dirname, "wallpapers/index.html"),
       },
     },
