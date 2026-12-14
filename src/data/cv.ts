@@ -48,8 +48,6 @@ export type CvCopy = {
     skills: string;
   };
   bio: string;
-  thesisLabel: string;
-  thesisSummary: string;
   interestsLabel: string;
   interests: string[];
   experience: ExperienceItem[];
@@ -75,9 +73,9 @@ export const CV_DATA: Record<Lang, CvCopy> = {
     backToCvLabel: "← Curriculum Vitae",
     sections: [
       { num: "01", id: "about", label: "About & Research" },
-      { num: "02", id: "experience", label: "Experience" },
-      { num: "03", id: "education", label: "Education" },
-      { num: "04", id: "projects", label: "Projects" },
+      { num: "02", id: "education", label: "Education" },
+      { num: "03", id: "projects", label: "Projects" },
+      { num: "04", id: "experience", label: "Experience" },
       { num: "05", id: "skills", label: "Toolkit" },
     ],
     sectionTitles: {
@@ -88,14 +86,12 @@ export const CV_DATA: Record<Lang, CvCopy> = {
       skills: "Toolkit & Environment",
     },
     bio: "Computer Science Master's student at Pontifícia Universidade Católica de Minas Gerais (PUC Minas), researching user behavior on social networks through the lens of Natural Language Processing, Graph Theory, and Machine Learning. Previously completed an academic exchange in Data Science Analytics at EPITA in Paris and worked in data engineering and backend systems.",
-    thesisLabel: "Ongoing M.Sc. Thesis",
-    thesisSummary:
-      "Investigating large-scale co-commenter networks across YouTube video comment sessions — combining memory-bounded block-wise projection, statistical backboning, Leiden community detection, and semantic topic modeling without materializing dense user-pair graphs in RAM.",
-    interestsLabel: "Interests",
+    interestsLabel: "Interests & Current Studies",
     interests: [
       "Online Behavior",
       "Graph Theory",
       "Graph Neural Networks",
+      "Graph Deep Learning",
       "NLP & Discourse",
       "Machine Learning",
     ],
@@ -177,9 +173,9 @@ export const CV_DATA: Record<Lang, CvCopy> = {
     backToCvLabel: "← Currículo",
     sections: [
       { num: "01", id: "about", label: "Sobre & Pesquisa" },
-      { num: "02", id: "experience", label: "Experiência" },
-      { num: "03", id: "education", label: "Educação" },
-      { num: "04", id: "projects", label: "Projetos" },
+      { num: "02", id: "education", label: "Educação" },
+      { num: "03", id: "projects", label: "Projetos" },
+      { num: "04", id: "experience", label: "Experiência" },
       { num: "05", id: "skills", label: "Ferramentas" },
     ],
     sectionTitles: {
@@ -189,15 +185,13 @@ export const CV_DATA: Record<Lang, CvCopy> = {
       projects: "Projetos",
       skills: "Ferramentas & Ambiente",
     },
-    bio: "Mestrando em Ciência da Computação na Pontifícia Universidade Católica de Minas Gerais (PUC Minas), pesquisando comportamento de usuários em redes sociais por meio de Processamento de Linguagem Natural, Teoria dos Grafos e Machine Learning. Realizou intercâmbio acadêmico em Data Science Analytics na EPITA em Paris e atuou com engenharia de dados e sistemas backend.",
-    thesisLabel: "Dissertação de Mestrado em Andamento",
-    thesisSummary:
-      "Investigando redes de co-comentadores em larga escala em sessões de comentários do YouTube — combinando projeção em blocos com uso limitado de memória, extração de backbone, detecção de comunidades com Leiden e modelagem semântica de tópicos sem materializar grafos densos em memória.",
-    interestsLabel: "Interesses",
+    bio: "Mestrando em Ciência da Computação na Pontifícia Universidade Católica de Minas Gerais (PUC Minas), pesquisando comportamento de usuários em redes sociais por meio de Processamento de Linguagem Natural, Teoria dos Grafos e Machine Learning. Realizei intercâmbio acadêmico em Data Science Analytics na EPITA em Paris e atuei com engenharia de dados e sistemas backend.",
+    interestsLabel: "Interesses & Estudos Atuais",
     interests: [
       "Comportamento Online",
       "Teoria dos Grafos",
       "Graph Neural Networks",
+      "Graph Deep Learning",
       "PLN & Discurso",
       "Machine Learning",
     ],

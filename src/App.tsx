@@ -13,7 +13,6 @@ import { ProjectsPage } from "@/components/ProjectsPage";
 import { SidebarRail } from "@/components/SidebarRail";
 import { WallpapersPage } from "@/components/WallpapersPage";
 import { CV_DATA } from "@/data/cv";
-import { PROJECTS } from "@/data/projects";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import {
   applyLang,
@@ -29,7 +28,6 @@ import {
 
 const SECTION_IDS = CV_DATA.en.sections.map((s) => s.id);
 const EMPTY_IDS: string[] = [];
-const THESIS_ID = "co-commenter-networks";
 
 export function App() {
   const [theme, setTheme] = React.useState<ThemeMode>(readInitialTheme);
@@ -38,7 +36,6 @@ export function App() {
   const activeSection = useActiveSection(route === "cv" ? SECTION_IDS : EMPTY_IDS);
 
   const copy = CV_DATA[lang];
-  const thesisTitle = PROJECTS.find((p) => p.id === THESIS_ID)?.title[lang] ?? "";
   const baseUrl = import.meta.env.BASE_URL;
 
   React.useEffect(() => {
@@ -97,14 +94,14 @@ export function App() {
           <ProjectsPage lang={lang} />
         ) : (
           <>
-            <AboutSection copy={copy} thesisTitle={thesisTitle} />
-            <ExperienceSection copy={copy} />
+            <AboutSection copy={copy} />
             <EducationSection copy={copy} />
 
-            <Section id="projects" num="04" title={copy.sectionTitles.projects}>
+            <Section id="projects" num="03" title={copy.sectionTitles.projects}>
               <ProjectList lang={lang} />
             </Section>
 
+            <ExperienceSection copy={copy} />
             <SkillsSection copy={copy} />
           </>
         )}

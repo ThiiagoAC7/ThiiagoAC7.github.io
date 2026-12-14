@@ -23,12 +23,12 @@ export const PROJECTS: ProjectEntry[] = [
     ongoing: true,
     highlights: {
       en: [
-        "Analysis of approximately 21M comments across 3,550 videos from 10 leading U.S. creators in 2024, with co-commenter networks of up to 11.7B edges.",
+        "Part of my ongoing M.Sc. thesis: analysis of approximately 21M comments across 3,550 videos from 10 leading U.S. creators in 2024, with co-commenter networks of up to 11.7B edges.",
         "Memory-efficient, block-wise generation of user pairs without materializing the full projection in memory at once.",
         "Backbone extraction and community detection with the Leiden algorithm, followed by characterization of community discourse using BERTopic and Sentence Transformers.",
       ],
       pt: [
-        "Análise de cerca de 21 milhões de comentários em 3.550 vídeos de 10 grandes criadores dos EUA em 2024, com redes de co-comentários de até 11,7 bilhões de arestas.",
+        "Parte da minha dissertação de mestrado em andamento: análise de cerca de 21 milhões de comentários em 3.550 vídeos de 10 grandes criadores dos EUA em 2024, com redes de co-comentários de até 11,7 bilhões de arestas.",
         "Construção em blocos de pares de usuários, sem materializar toda a projeção na memória de uma só vez.",
         "Extração de backbone e detecção de comunidades com o algoritmo Leiden, seguida da caracterização do discurso das comunidades com BERTopic e Sentence Transformers.",
       ],

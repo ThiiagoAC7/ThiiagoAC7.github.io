@@ -53,26 +53,20 @@ function EntryRow({
   );
 }
 
-export function AboutSection({ copy, thesisTitle }: { copy: CvCopy; thesisTitle: string }) {
+export function AboutSection({ copy }: { copy: CvCopy }) {
   return (
     <Section id="about" num="01" title={copy.sectionTitles.about}>
       <p className="bio-lead">{copy.bio}</p>
-      <div className="thesis-box">
-        <div className="thesis-label">{copy.thesisLabel}</div>
-        <p>
-          <strong>{thesisTitle}</strong> — {copy.thesisSummary}
-        </p>
-      </div>
-      <div className="interests">
+      <blockquote className="interests">
         {copy.interestsLabel}: {copy.interests.join(" · ")}
-      </div>
+      </blockquote>
     </Section>
   );
 }
 
 export function ExperienceSection({ copy }: { copy: CvCopy }) {
   return (
-    <Section id="experience" num="02" title={copy.sectionTitles.experience}>
+    <Section id="experience" num="04" title={copy.sectionTitles.experience}>
       <div>
         {copy.experience.map((item) => (
           <EntryRow
@@ -91,7 +85,7 @@ export function ExperienceSection({ copy }: { copy: CvCopy }) {
 
 export function EducationSection({ copy }: { copy: CvCopy }) {
   return (
-    <Section id="education" num="03" title={copy.sectionTitles.education}>
+    <Section id="education" num="02" title={copy.sectionTitles.education}>
       <div>
         {copy.education.map((item) => (
           <EntryRow
