@@ -21,16 +21,14 @@ export function ProjectRow({ project, lang }: { project: ProjectEntry; lang: Lan
       <div className="pub-top">
         <h3 className="pub-title">{project.title[lang]}</h3>
         <span className="pub-meta">
-          {project.year[lang]}
+          {project.year?.[lang]}
+          {project.year && (project.github || project.ongoing) ? " · " : null}
           {project.github ? (
-            <>
-              {" · "}
-              <a href={project.github} target="_blank" rel="noreferrer">
-                {copy.repo}
-              </a>
-            </>
+            <a href={project.github} target="_blank" rel="noreferrer">
+              {copy.repo}
+            </a>
           ) : project.ongoing ? (
-            ` · ${copy.ongoing}`
+            copy.ongoing
           ) : null}
         </span>
       </div>

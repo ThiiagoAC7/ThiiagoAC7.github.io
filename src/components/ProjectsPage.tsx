@@ -1,15 +1,15 @@
-import { ProjectRow } from "@/components/ProjectRow";
+import { ProjectCard } from "@/components/ProjectCard";
 import { SIDE_PROJECTS } from "@/data/sideProjects";
 import type { Lang } from "@/lib/preferences";
 
 const COPY = {
   en: {
     title: "Projects",
-    lead: "Side projects I am currently working on",
+    lead: "Personal projects I build for myself",
   },
   pt: {
     title: "Projetos",
-    lead: "Projetos pessoais em que estou trabalhando atualmente",
+    lead: "Projetos pessoais que desenvolvo para mim",
   },
 } as const;
 
@@ -25,9 +25,9 @@ export function ProjectsPage({ lang }: { lang: Lang }) {
 
       <p className="page-lead">{copy.lead}</p>
 
-      <div>
+      <div className="proj-grid">
         {SIDE_PROJECTS.map((project) => (
-          <ProjectRow key={project.id} project={project} lang={lang} />
+          <ProjectCard key={project.id} project={project} lang={lang} />
         ))}
       </div>
     </section>

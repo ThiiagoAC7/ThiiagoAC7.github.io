@@ -37,6 +37,7 @@ export function App() {
 
   const copy = CV_DATA[lang];
   const baseUrl = import.meta.env.BASE_URL;
+  const isWide = route === "wallpapers" || route === "projects";
 
   React.useEffect(() => {
     applyLang(lang, route);
@@ -71,7 +72,7 @@ export function App() {
   }, []);
 
   return (
-    <div className={clsx("shell", route === "wallpapers" && "is-wide")}>
+    <div className={clsx("shell", isWide && "is-wide")}>
       <SidebarRail
         copy={copy}
         lang={lang}
@@ -87,7 +88,7 @@ export function App() {
         onToggleTheme={toggleTheme}
       />
 
-      <main className={clsx("main-col", route === "wallpapers" && "is-wide")}>
+      <main className={clsx("main-col", isWide && "is-wide")}>
         {route === "wallpapers" ? (
           <WallpapersPage lang={lang} baseUrl={baseUrl} />
         ) : route === "projects" ? (

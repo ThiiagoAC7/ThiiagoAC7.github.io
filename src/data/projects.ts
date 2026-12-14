@@ -3,7 +3,7 @@ import type { Lang } from "@/lib/preferences";
 export type ProjectEntry = {
   id: string;
   title: Record<Lang, string>;
-  year: Record<Lang, string>;
+  year?: Record<Lang, string>;
   featured?: boolean;
   ongoing?: boolean;
   highlights: Record<Lang, string[]>;

@@ -7,7 +7,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "Linux Configuration Files (.dotfiles)",
       pt: "Arquivos de Configuração Linux (.dotfiles)",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "Personal Ubuntu desktop configuration files: i3-wm, polybar, rofi, dunst, and zsh with Starship.",
@@ -25,7 +24,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "WezTerm Configuration",
       pt: "Configuração do WezTerm",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "My WezTerm configuration.",
@@ -43,7 +41,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "WezTerm Session Manager",
       pt: "WezTerm Session Manager",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "Fork of the original wezterm-session-manager with improvements to workspace saving, loading from saved workspaces, workspace deletion, and other workflow enhancements.",
@@ -61,7 +58,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "Neovim Configuration",
       pt: "Configuração do Neovim",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "Personal modular Neovim configuration managed with lazy.nvim, with LSP support, Treesitter highlighting, and more.",
@@ -79,7 +75,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "Pop Shell Fork (GNOME Tiling Extension)",
       pt: "Fork do Pop Shell (Extensão de Tiling do GNOME)",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "Personal fork of pop-os/shell for GNOME 45–50 on Wayland, with independent secondary monitors, polling timers and unused subsystems removed, a rebuilt preferences UI, and fixes for display hotplug and cross-monitor sticky windows.",
@@ -97,7 +92,6 @@ export const SIDE_PROJECTS: ProjectEntry[] = [
       en: "R1 Battery Extension (GNOME Shell)",
       pt: "Extensão R1 Battery (GNOME Shell)",
     },
-    year: { en: "Ongoing", pt: "Contínuo" },
     highlights: {
       en: [
         "GNOME Shell extension that reads the battery frames pushed by the 2.4 GHz receiver of the Attack Shark R1 mouse and shows the percentage in the top bar.",
